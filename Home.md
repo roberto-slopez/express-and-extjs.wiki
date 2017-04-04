@@ -1,1 +1,33 @@
-Welcome to the express-and-extjs wiki!
+# ExtJS
+- [ ] Que es y que no es ExtJS
+- [ ] Componentes y programación orientada a componentes
+- [ ] Arquitectura
+- [ ] Sistema de clases
+- [ ] Convesión de nombres
+- [ ] Metodos y variables
+- [ ] Propiedades
+- [ ] Declaración
+- [ ] Configuraciones
+- [ ] Propiedades estáticas
+- [ ] Errors Handling & Debugging
+- [ ] Toolkits
+- [ ] Contenedores/Componentes/Layouts
+- [ ] La jerarquía de componentes
+- [ ] Paquete de datos
+- [ ] Esquemas
+- [ ] Stores
+- [ ] Tipos
+- [ ] Filtros
+- [ ] Agrupadores
+- [ ] Clasificadores
+- [ ] Models
+- [ ] Campos
+- [ ] Proxy
+- [ ] Asociaciones
+- [ ] Validaciones
+- [ ] Eventos
+- [ ] ViewControllers en Ext JS
+- [ ] ViewModels y Data Binding
+- [ ] ViewModel Internals
+- [ ] Controlar una aplicación con rutas
+- [ ] Extjs & ReactJS
