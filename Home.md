@@ -1,21 +1,21 @@
 # ExtJS
-- [ ] Que es y que no es ExtJS
-- [ ] Componentes y programación orientada a componentes
-- [ ] Arquitectura
-- [ ] Sistema de clases
-- [ ] Convesión de nombres
-- [ ] Metodos y variables
-- [ ] Propiedades
-- [ ] Declaración
-- [ ] Configuraciones
-- [ ] Propiedades estáticas
-- [ ] Errors Handling & Debugging
-- [ ] Toolkits
+- [x] Que es y que no es ExtJS
+- [x] Componentes y programación orientada a componentes
+- [x] Arquitectura
+- [x] Sistema de clases
+- [x] Convesión de nombres
+- [x] Metodos y variables
+- [x] Propiedades
+- [x] Declaración
+- [x] Configuraciones
+- [x] Propiedades estáticas
+- [] Errors Handling & Debugging
+- [x] Toolkits
 - [ ] Contenedores/Componentes/Layouts
 - [ ] La jerarquía de componentes
-- [ ] Paquete de datos
-- [ ] Esquemas
-- [ ] Stores
+- [x] Paquete de datos
+- [x] Esquemas
+- [x] Stores
 - [ ] Tipos
 - [ ] Filtros
 - [ ] Agrupadores
