@@ -9,7 +9,7 @@
 - [x] Declaración
 - [x] Configuraciones
 - [x] Propiedades estáticas
-- [] Errors Handling & Debugging
+- [ ] Errors Handling & Debugging
 - [x] Toolkits
 - [ ] Contenedores/Componentes/Layouts
 - [ ] La jerarquía de componentes
